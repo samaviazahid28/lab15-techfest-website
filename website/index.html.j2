@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Fest 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 650px;
+            margin: auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 { color: #174ea6; }
+        .server {
+            background: #e8f0fe;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Tech Fest 2026!</h1>
+        <p>Automated Website Deployment on AWS</p>
+        <p>Deployed using Terraform, Ansible, and Nginx.</p>
+
+        <div class="server">
+            <h2>Server Information</h2>
+            <p>Hostname: <strong>{{ ansible_hostname }}</strong></p>
+        </div>
+    </div>
+</body>
+</html>

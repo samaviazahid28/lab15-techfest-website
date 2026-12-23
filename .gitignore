@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+
+# AWS credentials and private keys
+*.pem
+*.key
+.env
+.env.*
+
+# Ansible
+*.retry
+
+# Installation files
+awscliv2.zip
